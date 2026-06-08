@@ -1,0 +1,581 @@
+{
+  "guides": [
+    {
+      "id": "app-structure",
+      "title": "App Structure",
+      "keywords": [
+        "app file structure",
+        "session identity",
+        "client parameters",
+        "partial class",
+        "global usings",
+        "lifecycle",
+        "host services",
+        "navigation",
+        "background work",
+        "client functions",
+        "messages",
+        "minimal app template",
+        "viewport layout",
+        "auto-scroll",
+        "QR code",
+        "join URL",
+        "multi-user session",
+        "invite link"
+      ],
+      "file": "docs/guides/app-structure.md",
+      "sizeBytes": 16251,
+      "alsoInclude": []
+    },
+    {
+      "id": "csharp-primer",
+      "title": "C# Language Primer",
+      "keywords": [
+        "C# 13",
+        "modern C#",
+        "dictionary literal",
+        "collection expression",
+        "primary constructor",
+        "raw string literal",
+        "async",
+        "await",
+        "ValueTask",
+        "IAsyncEnumerable",
+        "target typing",
+        "nullable reference types",
+        "records",
+        "pattern matching",
+        "file-scoped namespace",
+        "top-level statements",
+        "modern idioms",
+        "enterprise patterns",
+        "abstractions",
+        "factory",
+        "IUnitOfWork",
+        "dependency injection",
+        "mock",
+        "interface",
+        "abstract base class",
+        "syntax error",
+        "CS1003",
+        "CS1525",
+        "CS1026",
+        "CS0173",
+        "CS8917",
+        "CS0234"
+      ],
+      "file": "docs/guides/csharp-primer.md",
+      "sizeBytes": 5630,
+      "alsoInclude": []
+    },
+    {
+      "id": "app-api-reference",
+      "title": "App API Reference",
+      "keywords": [
+        "IApp",
+        "host services",
+        "server API",
+        "navigation",
+        "session",
+        "common utilities"
+      ],
+      "file": "docs/guides/app-api-reference.md",
+      "sizeBytes": 295834,
+      "alsoInclude": []
+    },
+    {
+      "id": "reactive-state",
+      "title": "Reactive State",
+      "keywords": [
+        "reactive",
+        "client reactive",
+        "user reactive",
+        "persistent reactive",
+        "persistent session reactive",
+        "persistent user reactive",
+        "persistence backend",
+        "postgres backend",
+        "public asset backend",
+        "reactive scope",
+        "value mutation"
+      ],
+      "file": "docs/guides/reactive-state.md",
+      "sizeBytes": 31864,
+      "alsoInclude": [
+        "app-structure",
+        "ui-components"
+      ]
+    },
+    {
+      "id": "ui-components",
+      "title": "UI Components",
+      "keywords": [
+        "layout",
+        "overlays",
+        "inputs",
+        "display",
+        "navigation",
+        "drag-and-drop",
+        "text",
+        "button",
+        "dialog",
+        "tabs",
+        "accordion",
+        "scroll area",
+        "toast",
+        "popover",
+        "chat interface",
+        "message bubbles"
+      ],
+      "file": "docs/guides/ui-components.md",
+      "sizeBytes": 15212,
+      "alsoInclude": [
+        "app-structure"
+      ]
+    },
+    {
+      "id": "ui-api-reference",
+      "title": "UI API Reference",
+      "keywords": [
+        "parallax",
+        "UI components API",
+        "method signatures",
+        "component parameters",
+        "props"
+      ],
+      "file": "docs/guides/ui-api-reference.md",
+      "sizeBytes": 176434,
+      "alsoInclude": []
+    },
+    {
+      "id": "styling-and-motion",
+      "title": "Styling \u0026 Motion",
+      "keywords": [
+        "crosswind",
+        "tailwind",
+        "theme constants",
+        "style arrays",
+        "motion",
+        "animation",
+        "UI guidelines",
+        "theme customization"
+      ],
+      "file": "docs/guides/styling-and-motion.md",
+      "sizeBytes": 12416,
+      "alsoInclude": [
+        "ui-components",
+        "app-structure",
+        "motion-reference"
+      ]
+    },
+    {
+      "id": "styling-guide",
+      "title": "Crosswind Styling Guide",
+      "keywords": [
+        "crosswind guide",
+        "UI design patterns",
+        "common pitfalls",
+        "sophisticated UI",
+        "layout patterns",
+        "gradient",
+        "overlay",
+        "CRT",
+        "scanline"
+      ],
+      "file": "docs/guides/styling-guide.md",
+      "sizeBytes": 31937,
+      "alsoInclude": [
+        "styling-and-motion"
+      ]
+    },
+    {
+      "id": "motion-reference",
+      "title": "Motion \u0026 Animation Reference",
+      "keywords": [
+        "motion spec",
+        "keyframe",
+        "animation",
+        "timing",
+        "staggered text",
+        "3D transform",
+        "filter animation",
+        "animatable properties",
+        "motion syntax grammar"
+      ],
+      "file": "docs/guides/motion-reference.md",
+      "sizeBytes": 25956,
+      "alsoInclude": [
+        "styling-and-motion"
+      ]
+    },
+    {
+      "id": "tailwind-reference",
+      "title": "Tailwind Utility Reference",
+      "keywords": [
+        "tailwind spec",
+        "utility classes",
+        "layout",
+        "flexbox",
+        "grid",
+        "spacing",
+        "typography",
+        "backgrounds",
+        "borders",
+        "effects",
+        "shadows",
+        "transitions"
+      ],
+      "file": "docs/guides/tailwind-reference.md",
+      "sizeBytes": 91715,
+      "alsoInclude": []
+    },
+    {
+      "id": "emergence",
+      "title": "Emergence",
+      "keywords": [
+        "emergence",
+        "emerge run",
+        "structured output",
+        "json",
+        "tools",
+        "agent",
+        "bestof",
+        "mapreduce",
+        "taskgraph",
+        "patterns",
+        "cancellation",
+        "timeout"
+      ],
+      "file": "docs/guides/emergence.md",
+      "sizeBytes": 40760,
+      "alsoInclude": [
+        "app-structure",
+        "ai-models"
+      ]
+    },
+    {
+      "id": "emergence-patterns",
+      "title": "Emergence Patterns",
+      "keywords": [
+        "mapreduce",
+        "taskgraph",
+        "treesearch",
+        "tree of thought",
+        "solver critic",
+        "debate",
+        "refine",
+        "plan and execute",
+        "router",
+        "ensemble",
+        "swarm",
+        "advanced patterns"
+      ],
+      "file": "docs/guides/emergence-patterns.md",
+      "sizeBytes": 29323,
+      "alsoInclude": [
+        "emergence"
+      ]
+    },
+    {
+      "id": "ai-models",
+      "title": "AI Models \u0026 LLM",
+      "keywords": [
+        "LLM model",
+        "model selection",
+        "Claude",
+        "Gemini",
+        "GPT",
+        "Grok",
+        "model enum",
+        "KernelContext",
+        "AI connection"
+      ],
+      "file": "docs/guides/ai-models.md",
+      "sizeBytes": 25121,
+      "alsoInclude": []
+    },
+    {
+      "id": "ai-image",
+      "title": "AI Image Generation",
+      "keywords": [
+        "image generation",
+        "ImageGenerator",
+        "AI image",
+        "photo",
+        "generate image",
+        "ImageGeneratorConfig"
+      ],
+      "file": "docs/guides/ai-image.md",
+      "sizeBytes": 4931,
+      "alsoInclude": [
+        "app-structure",
+        "emergence"
+      ]
+    },
+    {
+      "id": "ai-speech-and-audio",
+      "title": "AI Speech \u0026 Audio",
+      "keywords": [
+        "speech",
+        "TTS",
+        "STT",
+        "voice",
+        "transcribe",
+        "whisper",
+        "sound effect",
+        "SpeechGenerator",
+        "SpeechRecognizer",
+        "SoundEffectGenerator"
+      ],
+      "file": "docs/guides/ai-speech-and-audio.md",
+      "sizeBytes": 19755,
+      "alsoInclude": [
+        "app-structure",
+        "emergence"
+      ]
+    },
+    {
+      "id": "ai-video",
+      "title": "AI Video",
+      "keywords": [
+        "video generation",
+        "video enhancement",
+        "AI video",
+        "VideoGenerator",
+        "VideoEnhancer"
+      ],
+      "file": "docs/guides/ai-video.md",
+      "sizeBytes": 7021,
+      "alsoInclude": [
+        "app-structure",
+        "emergence"
+      ]
+    },
+    {
+      "id": "ai-web-and-data",
+      "title": "AI Web \u0026 Data",
+      "keywords": [
+        "web search",
+        "scrape",
+        "crawl",
+        "classify",
+        "OCR",
+        "embedding",
+        "vector",
+        "retrieve",
+        "rerank",
+        "file convert",
+        "WebSearcher",
+        "EmbeddingGenerator"
+      ],
+      "file": "docs/guides/ai-web-and-data.md",
+      "sizeBytes": 26294,
+      "alsoInclude": [
+        "emergence"
+      ]
+    },
+    {
+      "id": "ai-advanced",
+      "title": "AI Advanced",
+      "keywords": [
+        "database AI",
+        "vector store",
+        "AI policy",
+        "storage"
+      ],
+      "file": "docs/guides/ai-advanced.md",
+      "sizeBytes": 6554,
+      "alsoInclude": [
+        "emergence"
+      ]
+    },
+    {
+      "id": "audio-video",
+      "title": "Audio \u0026 Video",
+      "keywords": [
+        "audio",
+        "video",
+        "capture",
+        "speech",
+        "stream",
+        "effects",
+        "reverb",
+        "delay",
+        "mixer",
+        "synthesizer",
+        "oscillator",
+        "filter"
+      ],
+      "file": "docs/guides/audio-video.md",
+      "sizeBytes": 45445,
+      "alsoInclude": []
+    },
+    {
+      "id": "asset-system",
+      "title": "Asset System",
+      "keywords": [
+        "asset",
+        "cloud file",
+        "local file",
+        "cloud json",
+        "storage",
+        "metadata",
+        "URI",
+        "optimistic concurrency"
+      ],
+      "file": "docs/guides/asset-system.md",
+      "sizeBytes": 21194,
+      "alsoInclude": []
+    },
+    {
+      "id": "endpoints-webhooks",
+      "title": "Endpoints \u0026 Webhooks",
+      "keywords": [
+        "endpoints",
+        "webhooks",
+        "HTTP",
+        "HTTPS",
+        "WebSocket",
+        "TCP",
+        "TLS",
+        "UDP",
+        "public URL",
+        "tunneling",
+        "AppEndpointHost",
+        "function"
+      ],
+      "file": "docs/guides/endpoints-webhooks.md",
+      "sizeBytes": 39304,
+      "alsoInclude": []
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "keywords": [
+        "databases",
+        "PostgreSQL",
+        "SQL",
+        "db",
+        "AppDatabaseConnection"
+      ],
+      "file": "docs/guides/databases.md",
+      "sizeBytes": 570,
+      "alsoInclude": []
+    },
+    {
+      "id": "secrets",
+      "title": "Secrets and Credentials",
+      "keywords": [
+        "secrets",
+        "tokens",
+        "API keys",
+        "credentials",
+        "passwords",
+        "app.Secrets",
+        "ikon app secret"
+      ],
+      "file": "docs/guides/secrets.md",
+      "sizeBytes": 2032,
+      "alsoInclude": []
+    },
+    {
+      "id": "function-registry",
+      "title": "Function Registry",
+      "keywords": [
+        "function registry",
+        "registration",
+        "attribute",
+        "visibility",
+        "LLM tools",
+        "callable functions"
+      ],
+      "file": "docs/guides/function-registry.md",
+      "sizeBytes": 33200,
+      "alsoInclude": []
+    },
+    {
+      "id": "logging",
+      "title": "Logging",
+      "keywords": [
+        "log",
+        "logging",
+        "debug",
+        "warning",
+        "error",
+        "diagnostics"
+      ],
+      "file": "docs/guides/logging.md",
+      "sizeBytes": 759,
+      "alsoInclude": []
+    },
+    {
+      "id": "pipelines",
+      "title": "Pipelines",
+      "keywords": [
+        "pipeline",
+        "background processing",
+        "transform",
+        "processor",
+        "scheduled",
+        "cron"
+      ],
+      "file": "docs/guides/pipelines.md",
+      "sizeBytes": 1743,
+      "alsoInclude": []
+    },
+    {
+      "id": "pipelines-reference",
+      "title": "Pipelines Reference",
+      "keywords": [
+        "pipeline API",
+        "transform",
+        "processor",
+        "pipeline guide"
+      ],
+      "file": "docs/guides/pipelines-reference.md",
+      "sizeBytes": 83701,
+      "alsoInclude": []
+    },
+    {
+      "id": "frontend-fundamentals",
+      "title": "Frontend \u0026 Custom Components",
+      "keywords": [
+        "frontend",
+        "SDK",
+        "auth",
+        "connection",
+        "i18n",
+        "styling",
+        "query params",
+        "custom UI component",
+        "module",
+        "resolver",
+        "React",
+        "magic link login email template",
+        "emails folder"
+      ],
+      "file": "docs/guides/frontend-fundamentals.md",
+      "sizeBytes": 17869,
+      "alsoInclude": [
+        "ui-components"
+      ]
+    },
+    {
+      "id": "config-and-cli",
+      "title": "Config \u0026 CLI",
+      "keywords": [
+        "ikon-config.toml",
+        "CLI commands",
+        "build",
+        "deploy",
+        "run",
+        "auth",
+        "activation",
+        "targets"
+      ],
+      "file": "docs/guides/config-and-cli.md",
+      "sizeBytes": 4592,
+      "alsoInclude": []
+    }
+  ]
+}

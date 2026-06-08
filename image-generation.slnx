@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Config/">
+    <File Path="ikon-config.toml" />
+  </Folder>
+  <Folder Name="/App/">
+    <Project Path="app/image-generation/image-generation.csproj" />
+  </Folder>
+  <Folder Name="/Frontend/">
+    <Project Path="frontend-node/image-generation.Frontend.Node.csproj" />
+  </Folder>
+</Solution>

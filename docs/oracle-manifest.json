@@ -1,0 +1,104 @@
+{
+  "extractedAt": "2026-06-08T12:53:19.718164Z",
+  "mode": "nuget",
+  "assemblies": [
+    {
+      "name": "Ikon.AI",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:36Z",
+      "dllSize": 2118144,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.AI.Emergence",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:38Z",
+      "dllSize": 400896,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.App",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:38Z",
+      "dllSize": 1150464,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Common",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:36Z",
+      "dllSize": 968192,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Common.Core",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:34Z",
+      "dllSize": 1918976,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Crosswind",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:34Z",
+      "dllSize": 607744,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Parallax",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:40Z",
+      "dllSize": 1013248,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Pipeline",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:36Z",
+      "dllSize": 544768,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Pipelines.Public",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:38Z",
+      "dllSize": 280576,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Resonance",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:34Z",
+      "dllSize": 198144,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Resonance.Core",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:34Z",
+      "dllSize": 23552,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Sdk",
+      "version": "2.0.11.2041",
+      "dllMtimeUtc": "2026-06-02T05:17:34Z",
+      "dllSize": 101376,
+      "nugetVersion": "2.0.11.2041"
+    },
+    {
+      "name": "Ikon.Server",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:40Z",
+      "dllSize": 388608,
+      "nugetVersion": "3.2.14"
+    },
+    {
+      "name": "Ikon.Teleport",
+      "version": "3.2.14.0",
+      "dllMtimeUtc": "2026-06-02T05:17:32Z",
+      "dllSize": 86528,
+      "nugetVersion": "3.2.14"
+    }
+  ]
+}

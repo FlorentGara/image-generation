@@ -1,0 +1,26 @@
+# Database configurations for allocating databases for the app (run 'ikon app config' to apply changes)
+# Assigned database connection info is available via app.Databases in the app. Use 'ikon app db' commands to manage databases.
+# Format: "name:type" - valid types: postgres
+# Examples: "mydb:postgres"
+Databases = []
+
+# Activation configuration for the app (app activation is separate from deployment)
+[Activation]
+# Whether to stop all active sessions of the app when a version of the app is activated
+StopSessions = true
+
+# Authentication configuration for the app frontend
+[Auth]
+# Whether the frontend requires authentication before connection to the app is established
+Enabled = false
+# Available methods: google, microsoft, guest
+Methods = ["google", "microsoft", "guest"]
+# If non-empty, only allow users with email addresses from these domains to authenticate (e.g. ["mycompany.com"])
+DomainAllowlist = []
+
+# Target information for deployment (automatically configured with 'ikon app config')
+[Target]
+OrganisationId = "6a197c1689a4d93686517d67"
+SpaceId = "6a26bb951679548ec86e6a58"
+ChannelId = "6a26bb961679548ec86e6a59"
+Name = "image-generation"
