@@ -15,6 +15,7 @@ global using Ikon.Common.Core.Reactive;
 global using Ikon.Common.Core.Scope;
 global using Ikon.Common.Core;
 global using Ikon.Common;
+global using Ikon.Parallax.Components.ImageEditor;
 global using Ikon.Parallax.Components.Standard;
 global using Ikon.Parallax.Themes;
 global using Ikon.Parallax;
@@ -33,6 +34,9 @@ global using System.Text.Json;
 global using System.Threading.Tasks;
 global using System.Threading;
 global using System;
+global using SixLabors.ImageSharp;
+global using SixLabors.ImageSharp.Formats.Jpeg;
+global using SixLabors.ImageSharp.Processing;
 
 // Modify this to change the active theme
 global using Themes.Ikon;

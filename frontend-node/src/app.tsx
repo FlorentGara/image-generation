@@ -4,6 +4,7 @@ import { AuthProvider, ConnectionStateRenderer, IkonUiSurface, type Toast, useAu
 import { registerStandardUiModule, registerLucideIconsModule } from '@ikonai/sdk-react-ui-standard';
 import { AuthGuard } from './auth/auth-guard';
 import { authConfig } from './env';
+import { registerBrowserImageDropZoneModule } from './image-drop-zone';
 import { I18nProvider, useI18n } from './i18n/i18n';
 import { en } from './i18n/en';
 
@@ -32,7 +33,7 @@ function ConnectedApp() {
   const { toasts, dismissToast } = useToasts();
 
   const app = useIkonApp({
-    modules: [registerStandardUiModule, registerLucideIconsModule],
+    modules: [registerStandardUiModule, registerLucideIconsModule, registerBrowserImageDropZoneModule],
   });
 
   if (app.accessDeniedReason) {

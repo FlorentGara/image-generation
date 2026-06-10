@@ -29,6 +29,7 @@
     <PackageReference Include="Ikon.Server" Version="3.2.14" />
     <PackageReference Include="Ikon.Teleport" Version="3.2.14" />
     <PackageReference Include="Ikon.Sdk" Version="2.0.11.2041" />
+    <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
   </ItemGroup>
   <ItemGroup Condition="'$(IsIkonInternal)' == 'true'">
     <ProjectReference Include="$(IkonRoot)\Ikon.AI\Ikon.AI.csproj" />
